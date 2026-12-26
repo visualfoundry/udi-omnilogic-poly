@@ -8,8 +8,8 @@
   "credits": [
     {
       "author": "you",
-      "version": "0.1.1",
-      "date": "2026-10-22",
+      "version": "0.1.2",
+      "date": "2026-12-26",
       "description": "Hayward OmniLogic local-protocol integration for IoX/eisy"
     }
   ],
